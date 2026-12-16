@@ -15,6 +15,7 @@ System ekspercki wspomagający wybór gry planszowej, zrealizowany z wykorzystan
 
 ## Struktura projektu
 * `knowledge_base.clp` - baza wiedzy dziedzinowej (szablony faktów i reguły wnioskowania w CLIPS).
+* `resources.json` - zewnętrzny plik zasobowy z treściami pytań, opcji wyboru oraz nazwami gier.
 * `app.py` - warstwa interfejsu użytkownika (GUI) komunikująca się z silnikiem CLIPS.
 * `requirements.txt` - lista wymaganych pakietów Pythona.
 
